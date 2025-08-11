@@ -1,0 +1,24 @@
+{
+  "name": "indian-art-timeline",
+  "version": "1.0.0",
+  "description": "Interactive Timeline of Indian Art Forms - Assignment 1",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000 --open=/index.html",
+    "dev": "live-server --port=3000 --open=/index.html"
+  },
+  "keywords": [
+    "indian-art",
+    "timeline",
+    "interactive",
+    "art-history"
+  ],
+  "author": "Student",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "dependencies": {
+    "aos": "^2.3.4"
+  }
+} 
